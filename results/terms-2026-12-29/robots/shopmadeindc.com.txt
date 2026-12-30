@@ -1,0 +1,17 @@
+User-agent: *
+Disallow: /s/search
+Disallow: /s/cart/
+Disallow: /s/checkout/
+Disallow: /store/checkout
+Disallow: /store/status
+Disallow: /product/*/*/leave-review
+Crawl-delay: 5
+Disallow: /maker-community
+
+User-agent: Googlebot
+Disallow:
+User-agent: Googlebot-Image
+Disallow:
+
+Sitemap: https://www.shopmadeindc.com/sitemap.xml
+

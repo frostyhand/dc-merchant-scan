@@ -1,0 +1,32 @@
+User-agent: Googlebot
+Allow: /
+User-agent: Googlebot-Image
+Allow: /
+
+# AI training-only crawlers (search/answer bots stay allowed)
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: CCBot
+User-agent: Applebot-Extended
+User-agent: meta-externalagent
+User-agent: Bytespider
+Disallow: /
+
+User-agent: *
+Disallow: /product-category/combo/
+Disallow: /product-tag/insulated-tea-brewer/
+Disallow: /product-tag/tea-thermos/
+Disallow: /product-tag/portable/
+Disallow: /author-products/
+Disallow: /wp-admin/options.php?page=export_settings
+Disallow: */feed
+Disallow: */feed/
+Disallow: /*/feed
+Disallow: /*/feed/
+Disallow: /*.html
+Disallow: /product-tag/*
+Disallow: /product/*/?attribute_pa_size=*
+Disallow: /?attachment_id=*
+Disallow: /wp-content/uploads/wp-import-export-lite/
+
+Sitemap: https://www.teaism.com/sitemap.xml

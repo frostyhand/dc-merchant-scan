@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+logs/
+# full terms text is not republished; coded results and short quotes are
+results/*/terms/
+results/*/terms_then/
+results/*/rendered/
+results/*/part*/
+results/*/retry-*/
+# run-time shards and retry lists; the merged files are committed
+results/parts/price-*.jsonl
+results/*/robots_then/
+data/origins-*.csv
+data/retry-*.csv
+data/terms-retry-*.csv

@@ -1,0 +1,41 @@
+User-Agent: *
+Disallow: /cgi-bin/
+Disallow: /exec/
+Disallow: /admin/
+Disallow: /login.php
+Disallow: /login-checkout.html
+Disallow: /checkout.html
+Disallow: /*.php$
+Disallow: /*.pdf$
+Disallow: /?id=*
+Disallow: /?attachment_id=*
+Disallow: /*productOf=*
+Disallow: /*?ringType=*
+Disallow: /*?start=*
+Disallow: /*?cartId=*
+Disallow: /*?tempProdID
+Disallow: /cdn-cgi/l/email-protection
+
+# AI crawlers — explicitly allowed
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Applebot-Extended
+User-agent: meta-externalagent
+User-agent: Bytespider
+User-agent: Amazonbot
+Allow: /
+ 
+# LLMs file
+# https://www.tinyjewelbox.com/llms.txt
+
+Sitemap: https://www.tinyjewelbox.com/sitemap.xml
+Sitemap: https://www.tinyjewelbox.com/sitemap-product.xml
+Sitemap: https://www.tinyjewelbox.com/sitemap-images.xml
+Sitemap: https://www.tinyjewelbox.com/sitemap-pages.xml
+Sitemap: https://www.tinyjewelbox.com/sitemap-rolex.xml
+Sitemap: https://www.tinyjewelbox.com/sitemap-rolex-images.xml

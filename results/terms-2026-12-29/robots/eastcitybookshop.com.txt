@@ -1,0 +1,3 @@
+User-agent: dotbot
+Disallow: /i/
+Sitemap: https://eastcitybookshop.com/sitemap.txt

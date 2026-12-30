@@ -1,0 +1,180 @@
+wave,site,panel,url,verdict,markup_source,markup,shown,diff,diff_pct,sale_shown,sale_in_markup,agent_access_differs,agent_blocked_only,agent_rate_limited_only,agent_failed_only,agent_price_differs,shown_text,h1,valid_until_passed,raw_vs_rendered_differ
+DC1,1790coffee.com,dc_independent,https://1790coffee.com/products/1790-gift-cards,match,rendered,25.0,25,0.0,0.0,False,False,False,False,False,False,False,Sale price $25.00,1790 Gift Cards,,
+DC1,1790coffee.com,dc_independent,https://1790coffee.com/,no_markup_price,,,,,,,,False,False,False,False,,,1790 Coffee,,
+DC1,1790coffee.com,dc_independent,https://1790coffee.com/products/admirals-reserve,match,rendered,15.99,15.99,0.0,0.0,False,False,False,False,False,False,False,Sale price $15.99,Admiral's Reserve,,
+DC1,becausesciencedc.com,dc_independent,https://becausesciencedc.com/products/cherry-blossom-brooch-circuit-board-pin,match,rendered,54.0,54,0.0,0.0,False,False,False,False,False,False,False,$54.00,Cherry Blossom Brooch - Circuit Board Pin,False,
+DC1,becausesciencedc.com,dc_independent,https://becausesciencedc.com/products/arrow-cursor-pin,match,rendered,10.0,10,0.0,0.0,False,False,False,False,False,False,False,$10.00,Arrow Cursor Enamel Pin,False,
+DC1,becausesciencedc.com,dc_independent,https://becausesciencedc.com/products/mini-rainbow-circuit-board-framed-art-pride-flag,match,rendered,105.0,105,0.0,0.0,False,False,False,False,False,False,False,$105.00,Mini Rainbow Circuit Board Framed Art - Pride Flag,False,
+DC1,calabashtea.com,dc_independent,https://calabashtea.com/products/hawaiian-black-lava-salt,match,rendered,9.99,9.99,0.0,0.0,True,False,False,False,False,False,False,$9.99 USD,HAWAIIAN BLACK LAVA SALT,,
+DC1,calabashtea.com,dc_independent,https://calabashtea.com/products/allergy-relief-kit,match,rendered,44.44,44.44,0.0,0.0,True,False,False,False,False,False,False,$44.44 USD,ALLERGY RELIEF KIT,,
+DC1,calabashtea.com,dc_independent,https://calabashtea.com/products/get-my-mind-right-tea-brain-amp-memory,markup_higher,rendered,15.99,0.8,15.19,1898.8,True,False,False,False,False,False,False,$0.80,GET MY MIND RIGHT: Brain + Memory Tea,,
+DC1,gordyspicklejar.com,dc_independent,http://www.gordyspicklejar.com/product/bloody-mary-mix/,no_markup_price,,,,,,,,False,False,False,False,,,,,
+DC1,gordyspicklejar.com,dc_independent,http://www.gordyspicklejar.com/product/cajun-okra/,no_markup_price,,,,,,,,False,False,False,False,,,,,
+DC1,gordyspicklejar.com,dc_independent,http://www.gordyspicklejar.com/product/cherry-pepper-spread/,no_markup_price,,,,,,,,False,False,False,False,,,,,
+DC1,districtcutlery.com,dc_independent,https://districtcutlery.com/products/240mm-kobayashi-sg2-wa-gyuto-consignment,match,rendered,299.0,299,0.0,0.0,False,False,False,False,False,False,False,$299.00 USD,240mm Kobayashi SG2 Wa Gyuto (Consignment),,
+DC1,districtcutlery.com,dc_independent,https://districtcutlery.com/products/3-5-pro-tech-tr-3-integrity-topo-magnacut,match,rendered,270.0,270,0.0,0.0,False,False,False,False,False,False,False,$270.00 USD,"3.5"" Pro-Tech TR-3 Integrity TOPO Magnacut",,
+DC1,districtcutlery.com,dc_independent,https://districtcutlery.com/products/black-stainless-curved-grater,match,rendered,55.0,55,0.0,0.0,False,False,False,False,False,False,False,$55.00 USD,Black Stainless Curved Grater,,
+DC1,hughandcrye.com,dc_based,https://www.hughandcrye.com/products/key-lapel-pin,match,rendered,55.0,55,0.0,0.0,False,False,False,False,False,False,False,$ 55.00,Key Lapel Pin,,
+DC1,hughandcrye.com,dc_based,https://www.hughandcrye.com/products/fredrickson-popover,match,rendered,45.0,45,0.0,0.0,False,False,False,False,False,False,False,$ 45.00,Fredrickson Popover,,
+DC1,hughandcrye.com,dc_based,https://www.hughandcrye.com/products/amber-flower-lapel-pin,match,rendered,65.0,65,0.0,0.0,False,False,False,False,False,False,False,$ 65.00,Amber Flower,,
+DC1,merrypindc.com,dc_independent,https://www.merrypindc.com/product/color-together-brush-fine-tip-double-ended-markers-set-of-12-/7635,no_markup_price,,,,,,,,False,False,False,False,,,404,,
+DC1,merrypindc.com,dc_independent,https://www.merrypindc.com/product/darnn-black-elastic-25mm-x-3meters-fabric-elastic-band/7561,no_shown_price,rendered,4.5,,,,,,False,False,False,False,,,,,
+DC1,merrypindc.com,dc_independent,https://www.merrypindc.com/product/lima-collection-diamonds-fat-quarter-single-navy-100-cotton-18-x21-/BWLPHRF4GIYT6TLRFIYFHHT7,match,rendered,4.25,4.25,0.0,0.0,False,False,False,False,False,False,False,$4.25,"Lima Collection- Diamonds - Fat Quarter Single- Navy 100% Cotton (18""x21"")",,
+DC1,sankofa.com,dc_independent,https://www.sankofa.com/blank-2/black-power-afterlives-the-enduring-significance-of-the-black-panther-party,match,raw,26.95,26.95,0.0,0.0,False,False,False,False,False,False,False,$26.95,Black Power Afterlives: The Enduring Significance of the Black Panther Party,,False
+DC1,sankofa.com,dc_independent,https://www.sankofa.com/blank-2/dyslexia-and-me-how-to-survive-and-thrive-if-you-re-neurodivergent,match,raw,18.95,18.95,0.0,0.0,False,False,False,False,False,False,False,$18.95,Dyslexia and Me: How to Survive and Thrive If You're Neurodivergent,,False
+DC1,sankofa.com,dc_independent,https://www.sankofa.com/blank-2/wicked-enchantment-selected-poems,match,raw,25.95,25.95,0.0,0.0,False,False,False,False,False,False,False,$25.95,Wicked Enchantment: Selected Poems,,False
+DC1,shopsaltandsundry.com,dc_independent,https://www.shopsaltandsundry.com/products/triangles-geo-handmade-mug,match,rendered,56.0,56,0.0,0.0,False,False,False,False,False,False,False,$56.00,TRIANGLES GEO HANDMADE MUG,,
+DC1,shopsaltandsundry.com,dc_independent,https://www.shopsaltandsundry.com/products/shell-espresso-spoons-set-of-2,match,rendered,48.0,48,0.0,0.0,False,False,False,False,False,False,False,$48.00,"SHELL ESPRESSO SPOONS, SET OF 2",,
+DC1,shopsaltandsundry.com,dc_independent,https://www.shopsaltandsundry.com/products/bell-snuffer,match,rendered,12.0,12,0.0,0.0,False,False,False,False,False,False,False,$12.00,CANDLE SNUFFER,,
+DC1,threelittles.co,dc_independent,https://threelittles.co/products/swaddle-hatchling-bunnies,markup_higher,rendered,26.0,19.99,6.01,30.1,False,False,False,False,False,False,False,$19.99,SWADDLE - hatchling bunnies,,
+DC1,threelittles.co,dc_independent,https://threelittles.co/products/white-unicorn-junior-warmies,markup_lower,rendered,14.99,19.99,-5.0,-25.0,False,False,False,False,False,False,False,$19.99,WHITE UNICORN JUNIOR WARMIES,,
+DC1,threelittles.co,dc_independent,https://threelittles.co/products/long-sleeve-onesie-tie-dye,no_shown_price,rendered,32.0,,,,,,False,False,False,False,,,LONG SLEEVE ONESIE - tie dye,,
+DC1,whiskeddc.com,dc_independent,https://whiskeddc.com/products/congratulations-gift-box,match,rendered,38.95,38.95,0.0,0.0,False,False,False,False,False,False,False,$38.95,Congratulations Gift Box,,
+DC1,whiskeddc.com,dc_independent,https://whiskeddc.com/products/vegan-cranberry-orange,match,rendered,18.95,18.95,0.0,0.0,False,False,False,False,False,False,False,$18.95,Vegan Cranberry Orange Cookie,,
+DC1,whiskeddc.com,dc_independent,https://whiskeddc.com/products/pretzel-cowboy-cookies,match,rendered,18.95,18.95,0.0,0.0,False,False,False,False,False,False,False,$18.95,Pretzel Cowboy Cookies,,
+DC1,capitalcandyjar.com,dc_independent,https://capitalcandyjar.com/products/copy-of-gummi-bears-grape,match,rendered,6.45,6.45,0.0,0.0,False,False,False,False,False,False,False,$6.45,GUMMI BEARS-GRAPE,,
+DC1,capitalcandyjar.com,dc_independent,https://capitalcandyjar.com/products/cranberry-orange-pistachio-bark-8oz-box,match,rendered,16.95,16.95,0.0,0.0,False,False,False,False,False,False,False,$16.95,BARK-CRANBERRY ORANGE PISTACHIO,,
+DC1,capitalcandyjar.com,dc_independent,https://capitalcandyjar.com/products/gift-box-valentine,match_variant,rendered,37.95,42.95,-5.0,-11.6,False,False,False,False,False,False,False,$42.95,SIGNATURE VALENTINE GIFT BOX,,
+DC1,bergbites.com,dc_independent,https://bergbites.com/products/mighty-bite-peanut-butter-chocolate,match,rendered,3.99,3.99,0.0,0.0,True,False,False,False,False,False,False,$3.99,Mighty Bite - Peanut Butter Chocolate,,
+DC1,bergbites.com,dc_independent,https://bergbites.com/products/berg-bar-peanut-butter-dark-chocolate-plant-protein-crunch-box-of-8,match,rendered,29.99,29.99,0.0,0.0,False,False,False,False,False,False,False,$29.99,Berg Bar Peanut Butter Dark Chocolate - Plant Protein Crunch - Box of 8,,
+DC1,bergbites.com,dc_independent,https://bergbites.com/products/berg-bites-peanut-butter-dark-chocolate-box-of-8,match,rendered,24.99,24.99,0.0,0.0,False,False,False,False,False,False,False,$24.99,Berg Bites Peanut Butter Dark Chocolate - Box of 8,,
+DC1,allverygoods.com,dc_independent,https://allverygoods.com/products/holiday-cat-postcard-warm-wishes-dandy-cat,match,rendered,3.0,3,0.0,0.0,False,False,False,False,False,False,False,$3.00,Holiday Cat Postcard - Warm Wishes Dandy Cat,,
+DC1,allverygoods.com,dc_independent,https://allverygoods.com/products/bandana-cherry-blossom-stroll,match,raw,24.0,24,0.0,0.0,False,False,False,False,False,False,False,$24.00,Bandana - Cherry Blossom Stroll (Cherry Blossom 2026),,False
+DC1,allverygoods.com,dc_independent,https://allverygoods.com/products/gift-card,match,raw,10.0,10,0.0,0.0,False,False,False,False,False,False,False,$10.00,Gift Card,,False
+DC1,eachpeachmarket.com,dc_independent,https://eachpeachmarket.com/products/bussy-pistachio-filled-wafers,no_markup_price,,,,,,False,False,False,False,False,False,False,Price: $18.00,Bussy Pistachio Filled Wafers,,
+DC1,eachpeachmarket.com,dc_independent,https://eachpeachmarket.com/products/kids-each-peach-t-shirt,no_markup_price,,,,,,False,False,False,False,False,False,False,Price: $20.00,Kids Each Peach T-Shirt,,
+DC1,eachpeachmarket.com,dc_independent,https://eachpeachmarket.com/products/dick-taylor-chocolate-coated-cherries,no_markup_price,,,,,,False,False,False,False,False,False,False,Price: $16.75,Dick Taylor Chocolate Coated Cherries,,
+DC1,imsodconline.com,dc_independent,https://imsodconline.com/products/imsodc-street-sign-hoodie,match,rendered,60.0,60,0.0,0.0,False,False,False,False,False,False,False,$60.00 USD,ImSoDC Strèet Sign Hoodie,,
+DC1,imsodconline.com,dc_independent,https://imsodconline.com/products/imsodc-taxation-tees,match,rendered,35.0,35,0.0,0.0,False,False,False,False,False,False,False,$35.00 USD,ImSoDC Taxation Tees,,
+DC1,imsodconline.com,dc_independent,https://imsodconline.com/products/new-quadrant-snapback,match,rendered,49.0,49,0.0,0.0,False,False,False,False,False,False,False,$49.00 USD,NEW Quadrant Snapback,,
+DC1,gracestcoffee.com,dc_independent,https://www.gracestcoffee.com/shop/p/la-leona,no_shown_price,raw,20.0,,,,,,False,False,False,False,,,la leona,,False
+DC1,gracestcoffee.com,dc_independent,https://www.gracestcoffee.com/shop/p/holiday-gift-box,match,raw,58.0,58,0.0,0.0,False,False,False,False,False,False,False,$58.00,holiday gift box,,False
+DC1,gracestcoffee.com,dc_independent,https://www.gracestcoffee.com/shop/p/young-coffee-alliance,no_shown_price,raw,28.0,,,,,,False,False,False,False,,,young coffee alliance,,False
+DC1,musiconthehilldc.com,dc_independent,https://www.musiconthehilldc.com/store-1/p/tycoon-percussiob-supremo-select-series-willow-cajon,match,raw,185.0,185,0.0,0.0,False,False,False,False,False,False,False,$185.00,Tycoon Percussiob Supremo Select Series Willow Cajon,,False
+DC1,musiconthehilldc.com,dc_independent,https://www.musiconthehilldc.com/store-1/p/eastman-e1d,match,raw,699.0,699,0.0,0.0,False,False,False,False,False,False,False,$699.00,Eastman E1D,,False
+DC1,musiconthehilldc.com,dc_independent,https://www.musiconthehilldc.com/store-1/p/kala-parlour-guitar,match,raw,350.0,350,0.0,0.0,False,False,False,False,False,False,False,$350.00,Kala Parlour Guitar,,False
+DC1,tinyjewelbox.com,dc_based,https://www.tinyjewelbox.com/watches/tudor/1926-28mm-steel-and-rose-gold-3.html,match,rendered,4375.0,4375,0.0,0.0,False,False,False,False,False,False,False,"$4,375.00",1926 28mm Steel And Rose Gold,,
+DC1,tinyjewelbox.com,dc_based,https://www.tinyjewelbox.com/jewelry-designers/anita-ko/jneck01460-jneck01460.html,match,rendered,30200.0,30200,0.0,0.0,False,False,False,False,False,False,False,"$30,200.00",Yellow Gold and Diamond Thin Pave Cleo Choker,,
+DC1,tinyjewelbox.com,dc_based,https://www.tinyjewelbox.com/watches/patek-philippe/patek-philippe-aquanaut-white-gold-5968g0105968g010.html,match,rendered,88898.0,88898,0.0,0.0,False,False,False,False,False,False,False,"$88,898.00",Patek Philippe Aquanaut White Gold 5968G-010,,
+DC1,smallplanescoffee.com,dc_independent,https://smallplanescoffee.com/products/hi-me-gateway-250g,match,rendered,6.23,6.23,0.0,0.0,False,False,False,False,False,False,False,$6.23 USD,Hi Me - Gateway 250g,,
+DC1,smallplanescoffee.com,dc_independent,https://smallplanescoffee.com/products/slipstream-bright,no_markup_price,,,,,,False,False,False,False,False,False,False,$40.00/ea,,,
+DC1,smallplanescoffee.com,dc_independent,https://smallplanescoffee.com/products/baby-blue-logo-hat,match,rendered,30.0,30,0.0,0.0,False,False,False,False,False,False,False,$30.00 USD,Baby Blue Dad Hat,,
+DC1,scoutbags.com,dc_based,https://scoutbags.com/products/beverage-bag-north-carolina,match,rendered,15.0,15,0.0,0.0,False,False,False,False,False,False,False,Sale price $15.00,SPIRIT LIFTAH GIFT BAG,False,
+DC1,scoutbags.com,dc_based,https://scoutbags.com/products/gift-bag-x-large-gold-gone-wild,match,rendered,23.0,23,0.0,0.0,False,False,False,False,False,False,False,Sale price $23.00,GIFT BAG X-LARGE,False,
+DC1,scoutbags.com,dc_based,https://scoutbags.com/products/gift-bag-set-of-4-frost-yourself,match,rendered,48.0,48,0.0,0.0,False,False,False,False,False,False,False,Sale price $48.00,MIXED GIFT BAG SET (SET OF 4),False,
+DC1,wovenhistory.com,dc_independent,https://wovenhistory.com/products/ancient-indus-valley-terra-cotta-vessel,match,rendered,820.0,820,0.0,0.0,False,False,False,False,False,False,False,$820.00,Ancient Indus Valley Terra Cotta Vessel,,
+DC1,wovenhistory.com,dc_independent,https://wovenhistory.com/products/afghan-baluch-42-x-60,match,rendered,1180.0,1180,0.0,0.0,False,False,False,False,False,False,False,"$1,180.00",Afghan Baluch 4'2 x 6'0,,
+DC1,wovenhistory.com,dc_independent,https://wovenhistory.com/,no_markup_price,,,,,,,,False,False,False,False,,,,,
+DC1,bicyclespacedc.com,dc_independent,http://www.bicyclespacedc.com/products/gift-card-100,match,raw,100.0,100,0.0,0.0,False,False,False,False,False,False,False,$100.00,,,False
+DC1,bicyclespacedc.com,dc_independent,http://www.bicyclespacedc.com/products/gift-card-25,match,raw,25.0,25,0.0,0.0,False,False,False,False,False,False,False,$25.00,,,False
+DC1,bicyclespacedc.com,dc_independent,http://www.bicyclespacedc.com/products/gift-card-1000,match,raw,1000.0,1000,0.0,0.0,False,False,False,False,False,False,False,"$1,000.00",,,False
+DC1,femmefataledc.com,dc_independent,https://www.femmefataledc.com/events/sing-dc-ms-p-4hbst,no_markup_price,,,,,,,,False,False,False,False,,,SING DC,,
+DC1,captaincookiedc.com,dc_independent,https://captaincookiedc.com/product/ginger-molasses-cookie/,match,raw,3.0,3,0.0,0.0,False,False,False,False,False,False,False,$3.00,Ginger Molasses Cookie,False,False
+DC1,captaincookiedc.com,dc_independent,https://captaincookiedc.com/product-category/milk/,no_markup_price,,,,,,False,False,False,False,False,False,False,$8.00,Milk,,
+DC1,captaincookiedc.com,dc_independent,https://captaincookiedc.com/product/soda-float/,match,raw,8.0,8,0.0,0.0,False,False,False,False,False,False,False,$8.00,Soda Float,False,False
+DC1,amazifoods.com,dc_independent,https://amazifoods.com/products/ginger-lime-jackfruit-chews,error,,,,,,,,False,False,False,False,,,,False,
+DC1,amazifoods.com,dc_independent,https://amazifoods.com/en-ca/products/amazidtc-variety-pack,match,raw,53.0,53,0.0,0.0,False,False,False,False,False,False,False,$53.00,Amazi Variety Pack,False,False
+DC1,amazifoods.com,dc_independent,https://amazifoods.com/products/amazi-gift-card,match,raw,15.0,15,0.0,0.0,False,False,False,False,False,False,False,$15.00,Amazi Gift Card,False,False
+DC1,groovydc.com,dc_independent,https://groovydc.com/products/holographic-red-star,match,raw,5.25,5.25,0.0,0.0,False,False,False,False,False,False,False,$5.25,Holographic Dazzler Red Star,,False
+DC1,groovydc.com,dc_independent,https://groovydc.com/products/copy-of-mylar-balloons-hb-gold-and-gold-rose,match,raw,5.25,5.25,0.0,0.0,False,False,False,False,False,False,False,$5.25,Happy Birthday - My little pony,,False
+DC1,groovydc.com,dc_independent,https://groovydc.com/products/welcome-back,match,raw,5.25,5.25,0.0,0.0,False,False,False,False,False,False,False,$5.25,Welcome Back,,False
+DC1,jointcustodydc.com,dc_independent,https://jointcustodydc.com/products/vintage-barrys-bad-rap-t-shirt,no_shown_price,raw,49.69,,,,,,False,False,False,False,,,"Vintage Marion Barry ""Barry's Bad Rap"" T-Shirt",False,False
+DC1,jointcustodydc.com,dc_independent,https://jointcustodydc.com/products/vintage-tora-tora-surprise-attack-t-shirt,match,raw,49.99,49.99,0.0,0.0,False,False,False,False,False,False,False,$49.99 USD,"Vintage Tora Tora ""Surprise Attack"" T-Shirt",False,False
+DC1,jointcustodydc.com,dc_independent,https://jointcustodydc.com/products/vintage-catfish,match,raw,49.99,49.99,0.0,0.0,False,False,False,False,False,False,False,$49.99 USD,"Vintage Catfish Hodge ""The Bayou"" T-Shirt",False,False
+DC1,nubianhueman.com,dc_independent,https://nubianhueman.com/products/nina-chanel-abney,match,raw,69.95,69.95,0.0,0.0,False,False,False,False,False,False,False,$69.95,Nina Chanel Abney,False,False
+DC1,nubianhueman.com,dc_independent,https://nubianhueman.com/products/mini-dress,match,raw,161.0,161,0.0,0.0,True,False,False,False,False,False,False,$161.00,Mini Dress,False,False
+DC1,nubianhueman.com,dc_independent,https://nubianhueman.com/products/punu-pillar,match,raw,80.0,80,0.0,0.0,False,False,False,False,False,False,False,$80.00,Punu Pillar Candle,False,False
+DC1,shelovesme.com,dc_independent,https://shelovesme.com/products/snow-graham-3244-mae-noteset-set,match,raw,18.0,18,0.0,0.0,False,False,False,False,False,False,False,$18.00,White Daisy Note Set By Snow & Graham,,False
+DC1,shelovesme.com,dc_independent,https://shelovesme.com/products/little-red-candle,match,rendered,30.0,30,0.0,0.0,False,False,False,False,False,False,False,$30.00,Little Red Candle,,
+DC1,shelovesme.com,dc_independent,https://shelovesme.com/products/emma-phelan-design-volare-100-silk-scarf-small-bandana-size-20-x-20,match,rendered,98.0,98,0.0,0.0,False,False,False,False,False,False,False,$98.00,"Emma Phelan Design - Volare 100% Silk Scarf: Small (Bandana Size) 20"" X 20""",,
+DC1,spintimerecords.com,dc_independent,https://spintimerecords.com/products/raptureep,match,rendered,36.5,36.5,0.0,0.0,False,False,False,False,False,False,False,Sale price $36.50,"Rapture (12"" EP)",False,
+DC1,spintimerecords.com,dc_independent,https://spintimerecords.com/products/tche-belew-lp,match,rendered,22.5,22.5,0.0,0.0,False,False,False,False,False,False,False,Sale price $22.50,Tche Belew (LP),False,
+DC1,spintimerecords.com,dc_independent,https://spintimerecords.com/products/space-beyond-the-solar-system-ft-damu-the-fudgemunk-archie-shepp-3lp,match,rendered,37.5,37.5,0.0,0.0,False,False,False,False,False,False,False,Sale price $37.50,Space Beyond The Solar System (ft. Damu The Fudgemunk & Archie Shepp) (3LP),False,
+DC1,tnuck.com,dc_based,https://tnuck.com/products/honey-lilla-thong-wrap-sandal,match,rendered,195.0,195,0.0,0.0,False,False,True,False,False,True,,$195,"LOEFFLER RANDALL
+Honey Lilla Thong Wrap Sandal",,
+DC1,tnuck.com,dc_based,https://tnuck.com/products/isabella-acrylic-stemless-wine-glass-set-of-8,match,rendered,144.0,144,0.0,0.0,False,False,False,False,False,False,False,$144,"JULISKA
+Isabella Acrylic Stemless Wine Glass Set Of 8",,
+DC1,tnuck.com,dc_based,https://tnuck.com/products/stone-port-mini-bag,match,rendered,485.0,485,0.0,0.0,False,False,False,False,False,False,False,$485,"VASIC
+Stone Port Mini Bag",,
+DC1,childsplaytoysandbooks.com,dc_independent,https://childsplaytoysandbooks.com/products/my-1st-musical-walker,match,rendered,84.99,84.99,0.0,0.0,False,False,False,False,False,False,False,$84.99,My 1st Musical Walker,,
+DC1,arcaychocolates.com,dc_independent,https://arcaychocolates.com/products/box-of-9-bonbons,match,rendered,39.0,39,0.0,0.0,False,False,False,False,False,False,False,$39.00 USD,Box of 9 Bonbons,,
+DC1,arcaychocolates.com,dc_independent,https://arcaychocolates.com/products/box-of-16-bonbons,match,rendered,66.0,66,0.0,0.0,False,False,False,False,False,False,False,$66.00 USD,Box of 16 Bonbons,,
+DC1,arcaychocolates.com,dc_independent,https://arcaychocolates.com/products/copy-of-deluxe-grand-cru-set-16,match,rendered,175.0,175,0.0,0.0,False,False,False,False,False,False,False,$175.00 USD,Deluxe Prime Cru Set 16,,
+DC1,blacksquirrelcompany.com,dc_independent,https://www.blacksquirrelcompany.com/product-page/oversized-faded-t-shirt-1,match,raw,29.5,29.5,0.0,0.0,False,False,False,False,False,False,False,$29.50,Oversized faded t-shirt,,False
+DC1,blacksquirrelcompany.com,dc_independent,https://www.blacksquirrelcompany.com/product-page/denim-purse-with-swarovski,match,raw,60.0,60,0.0,0.0,False,False,False,False,False,False,False,$60.00,Denim Purse with Swarovski,,False
+DC1,blacksquirrelcompany.com,dc_independent,https://www.blacksquirrelcompany.com/product-page/quilted-mali-st-johns-bay-unisex-jacket,match,raw,100.0,100,0.0,0.0,True,False,False,False,False,False,False,$100.00,Quilted Mali St. John's Bay Unisex Jacket,,False
+DC1,littledistrictbooks.com,dc_independent,https://littledistrictbooks.com/products/copy-of-little-district-notebooks,match,rendered,21.0,21,0.0,0.0,False,False,False,False,False,False,False,$21.00,Progressive Pride Notebook,,
+DC1,handmadehabitat.co,dc_independent,https://www.handmadehabitat.co/products/restore-bath-salt,match,rendered,24.0,24,0.0,0.0,False,False,False,False,False,False,False,$24.00 USD,Restore Bath Salt,,
+DC1,handmadehabitat.co,dc_independent,https://www.handmadehabitat.co/products/brass-mirror-stand,match,rendered,36.0,36,0.0,0.0,True,False,False,False,False,False,False,$36.00 USD,Brass Mirror with Stand,,
+DC1,handmadehabitat.co,dc_independent,https://www.handmadehabitat.co/products/soft-yarrow-facial-cleanser,match,rendered,14.0,14,0.0,0.0,False,False,False,False,False,False,False,$14.00 USD,Soft Yarrow Facial Cleanser,,
+DC1,propertopper.com,dc_independent,https://www.propertopper.com/product/frog-cross-stitch-kit/QISLSTJWJW2HNOXCEU3MS4PC,no_shown_price,rendered,20.0,,,,,,False,False,False,False,,,,,
+DC1,propertopper.com,dc_independent,https://www.propertopper.com/product/gold-thread-embroidered-flower-pouch/BXQSRJDUQ7XPVV7DUVGDFZVY,match,rendered,18.0,18,0.0,0.0,False,False,False,False,False,False,,$18.00,GOLD THREAD EMBROIDERED FLOWER POUCH,,
+DC1,propertopper.com,dc_independent,https://www.propertopper.com/product/little-gift-item/EEPDAXD3PBYIFWGXQLCG46IW,match,rendered,10.0,10,0.0,0.0,False,False,False,False,False,False,False,$10.00,little gift item,,
+DC1,framebridge.com,dc_based,https://www.framebridge.com/products/framebridge-gift-card,walled,,,,,,,,False,False,False,False,,,,,
+DC1,framebridge.com,dc_based,https://www.framebridge.com/products/indigo-walnut-round,no_shown_price,rendered,85.0,,,,,,False,False,False,False,,,Indigo Walnut Round,,
+DC1,framebridge.com,dc_based,https://www.framebridge.com/products/irvine-slim-white-frame,no_shown_price,rendered,60.0,,,,,,False,False,False,False,,,Irvine Slim,,
+DC1,urbandwelldc.com,dc_independent,https://www.urbandwelldc.com/giftcards/p/mailed-gift-card,no_shown_price,raw,25.0,,,,,,False,False,False,False,,,MAILED GIFT CARD,,False
+DC1,urbandwelldc.com,dc_independent,https://www.urbandwelldc.com/giftcards/p/gift-card,no_shown_price,raw,25.0,,,,,,False,False,False,False,,,EMAILED GIFT CARD,,False
+DC1,shop.compasscoffee.com,dc_independent,https://shop.compasscoffee.com/products/roasters-choice-subscription-light-roast,markup_higher,rendered,82.99,74.69,8.3,11.1,True,False,False,False,False,False,False,$74.69,Roaster's Choice Subscription - Light Roast,,
+DC1,shop.compasscoffee.com,dc_independent,https://shop.compasscoffee.com/products/horizon-blend,match,rendered,16.99,16.99,0.0,0.0,False,False,False,False,False,False,False,$16.99,Horizon Blend,,
+DC1,shop.compasscoffee.com,dc_independent,https://shop.compasscoffee.com/products/decaf-espresso,markup_higher,rendered,16.99,15.29,1.7,11.1,True,False,False,False,False,False,False,$15.29,Emblem Espresso Decaf 12oz Tin,,
+DC1,swingscoffee.com,dc_independent,https://www.swingscoffee.com/products/cold-brew,no_shown_price,rendered,16.0,,,,,,False,False,False,False,,,COLD BREW,,
+DC1,swingscoffee.com,dc_independent,https://www.swingscoffee.com/products/roasters-choice,match,rendered,20.0,20,0.0,0.0,False,False,False,False,False,False,False,$20.00,ROASTER'S CHOICE,,
+DC1,swingscoffee.com,dc_independent,https://www.swingscoffee.com/products/g-street,no_shown_price,rendered,15.0,,,,,,False,False,False,False,,,G STREET,,
+DC1,bailiwickclothing.com,dc_independent,https://bailiwickclothing.com/products/unisex-bailiwick-bullets-t-shirt,match,raw,20.0,20,0.0,0.0,False,False,False,False,False,False,False,$20.00 USD,Unisex 'Bailiwick Buckets' T-shirt,,False
+DC1,bailiwickclothing.com,dc_independent,https://bailiwickclothing.com/products/mens-the-district-vs-congress-t-shirt,match,rendered,20.0,20,0.0,0.0,True,False,False,False,False,False,False,$20.00 USD,Unisex The District vs. Congress T-shirt,,
+DC1,bluemercury.com,dc_based,https://bluemercury.com/products/la-mer-the-lip-volumizer,walled,,,,,,,,False,False,False,False,,,,,
+DC1,bluemercury.com,dc_based,https://bluemercury.com/products/clinique-repairwear-laser-focus-wrinke-correcting-eye-cream,walled,,,,,,,,False,False,False,False,,,,,
+DC1,bluemercury.com,dc_based,https://bluemercury.com/products/acqua-di-parma-essenza-deodorant-stick,walled,,,,,,,,False,False,False,False,,,,,
+DC1,chingchingcha.com,dc_independent,https://www.chingchingcha.com/tea/p/relaxation-4-oz,error,,,,,,,,False,False,False,False,,,,,
+DC1,chingchingcha.com,dc_independent,https://www.chingchingcha.com/tea/p/matcha-supreme-35-oz,error,,,,,,,,True,False,False,False,,,,,
+DC1,chingchingcha.com,dc_independent,https://www.chingchingcha.com/tea/p/rooibos-4-oz,error,,,,,,,,True,False,False,False,,,,,
+DC1,georgetowncupcake.com,dc_based,https://georgetowncupcake.com/products/white-chocolate-peppermint,walled,,,,,,,,False,False,False,False,,,,,
+DC1,georgetowncupcake.com,dc_based,https://georgetowncupcake.com/products/october-birthday-dozen,match,rendered,45.0,45,0.0,0.0,False,False,False,False,False,False,False,$45,october birthday dozen,False,
+DC1,georgetowncupcake.com,dc_based,https://georgetowncupcake.com/products/summer-dozen,walled,,,,,,,,True,False,False,False,,,,,
+DC1,relume.co,dc_independent,https://relume.co/products/pressed-flower-earrings,match,rendered,20.0,20,0.0,0.0,False,False,True,False,False,True,,$20.00,Pressed Flower Earrings - Big Red Oval,,
+DC1,lostsockroasters.com,dc_independent,https://lostsockroasters.com/products/two-steps-forward-wholesale,no_markup_price,,,,,,,,False,False,False,False,,,TWO STEPS WHOLESALE,,
+DC1,lostsockroasters.com,dc_independent,https://lostsockroasters.com/,no_markup_price,,,,,,,,False,False,False,False,,,,,
+DC1,lostsockroasters.com,dc_independent,https://lostsockroasters.com/products/house-blend-box,match,rendered,18.0,18,0.0,0.0,False,False,False,False,False,False,False,$18.00,WESTERN HOUSE BLEND,,
+DC1,hillskitchen.com,dc_independent,https://www.hillskitchen.com/essentials/p/basic-w25ls,match,raw,250.0,250,0.0,0.0,False,False,True,False,False,True,,$250.00,Basic,,False
+DC1,hillskitchen.com,dc_independent,https://www.hillskitchen.com/bakeware/p/gold-package-adaf8,error,,,,,,,,False,False,False,False,,,,,
+DC1,hillskitchen.com,dc_independent,https://www.hillskitchen.com/essentials/p/gold-package-z6568,error,,,,,,,,False,False,False,False,,,,,
+DC1,shopantiochia.com,dc_independent,https://shopantiochia.com/products/atlas-cotton-throw-burgundy,walled,,,,,,,,True,False,False,False,,,,,
+DC1,shopantiochia.com,dc_independent,https://shopantiochia.com/products/athena-duvet-cover-set-grey,walled,,,,,,,,True,False,False,False,,,,,
+DC1,shopantiochia.com,dc_independent,https://shopantiochia.com/products/turkish-hand-towel-nova-dark-green,match,rendered,15.0,15,0.0,0.0,False,False,True,False,False,True,,$15.00,"Turkish Hand Towel - Nova Collection, Dark Green",,
+DC1,terratorie.com,dc_independent,https://terratorie.com/products/prince-georges-county-greeting-card,match,rendered,6.0,6,0.0,0.0,False,False,True,False,False,True,,$6.00,Prince George's County Greeting Card,False,
+DC1,terratorie.com,dc_independent,https://terratorie.com/products/takoma-dc-heights-print,walled,,,,,,,,False,False,False,False,,,,,
+DC1,terratorie.com,dc_independent,https://terratorie.com/products/terratorie-gift-card,match,rendered,35.0,35,0.0,0.0,False,False,True,False,False,True,,$35.00,Terratorie Gift Card,False,
+DC1,urbanstems.com,dc_based,https://urbanstems.com/products/the-bundle-of-joy-partner,walled,,,,,,,,False,False,False,False,,,,,
+DC1,urbanstems.com,dc_based,https://urbanstems.com/products/the-winter-silk,walled,,,,,,,,False,False,False,False,,,,,
+DC1,urbanstems.com,dc_based,https://urbanstems.com/products/the-calla-beauty-partner,walled,,,,,,,,False,False,False,False,,,,,
+DC1,brakeink.com,dc_independent,https://www.brakeink.com/products/pagoda-notepad-personalized,match,raw,28.0,28,0.0,0.0,False,False,False,False,False,False,False,$28.00 USD,PAGODA NOTEPAD- PERSONALIZED,,False
+DC1,brakeink.com,dc_independent,https://www.brakeink.com/products/lacrosse-note-card,match,rendered,15.0,15,0.0,0.0,False,False,False,False,False,False,False,$15.00 USD,LACROSSE NOTE CARD,,
+DC1,brakeink.com,dc_independent,https://www.brakeink.com/products/cross-personalized-circular-easter-placecards,match,rendered,5.5,5.5,0.0,0.0,False,False,False,False,False,False,False,$5.50 USD,CROSS PERSONALIZED CIRCULAR EASTER PLACECARDS,,
+DC1,bakedandwired.com,dc_based,https://bakedandwired.com/shop/gluten-free-chipper/,match,raw,6.2,6.2,0.0,0.0,False,False,False,False,False,False,False,$6.20,gf (gluten free) chipper,False,False
+DC1,bakedandwired.com,dc_based,https://bakedandwired.com/shop/flapjack/,match,raw,5.95,5.95,0.0,0.0,False,False,False,False,False,False,False,$5.95,flapjack,False,False
+DC1,bakedandwired.com,dc_based,https://bakedandwired.com/shop/rice-krispie-treat/,match,raw,27.0,27,0.0,0.0,False,False,False,False,False,False,False,$27.00,rice krispie treat,False,False
+DC1,georgetownoptician.com,dc_based,https://www.georgetownoptician.com/product/1013-horn/,no_markup_price,,,,,,False,False,False,False,False,False,False,"$2,195",1013 HORN,,
+DC1,georgetownoptician.com,dc_based,https://www.georgetownoptician.com/product/fellini-sun-frame-only/,no_markup_price,,,,,,False,False,False,False,False,False,False,$985,FELLINI SUN,,
+DC1,georgetownoptician.com,dc_based,https://www.georgetownoptician.com/product/pablo/,no_markup_price,,,,,,False,False,False,False,False,False,False,$620,PABLO,,
+DC1,homerulerecords.com,dc_independent,https://homerulerecords.com/products/%CE%BC%CE%AC%CE%BD%CE%BF%CF%82-%CF%87%CE%B1%CF%84%CE%B6%CE%B9%CE%B4%CE%AC%CE%BA%CE%B9%CF%82-%CE%BC%CE%B1%CE%BD%CF%8E%CE%BB%CE%B7%CF%82-%CE%BC%CE%B7%CF%84%CF%83%CE%B9%CE%AC%CF%82-%CE%B4%CE%AE%CE%BC%CE%B7%CF%84%CF%81%CE%B1-%CE%B3%CE%B1%CE%BB%CE%AC%CE%BD%CE%B7-%CF%83%CF%84%CE%AF%CF%87%CE%BF%CE%B9-%CE%BD%CE%AF%CE%BA%CE%BF%CF%82-%CE%B3%CE%BA%CE%AC%CF%84%CF%83%CE%BF%CF%82-%CF%84%CE%B7%CF%82-%CE%B3%CE%B7%CF%82-%CF%84%CE%BF-%CF%87%CF%81%CF%85%CF%83%CE%AC%CF%86%CE%B9,match,rendered,20.0,20,0.0,0.0,False,False,False,False,False,False,False,$20.00,"Μάνος Χατζιδάκις*, Μανώλης Μητσιάς, Δήμητρα Γαλάνη , Στίχοι: Νίκος Γκάτσος – Της Γης Το Χρυσάφι",,
+DC1,homerulerecords.com,dc_independent,https://homerulerecords.com/products/paul-zanga-etong-ntomba-wa-lod-ma-ave,match,rendered,160.0,160,0.0,0.0,False,False,False,False,False,False,False,$160.00,Paul Zanga – Etong Ntomba / Wa Lod Ma Ave?,,
+DC1,homerulerecords.com,dc_independent,https://homerulerecords.com/products/trick-e-tea-words-of-fury-words-of-wisdom,no_shown_price,rendered,31.15,,,,,,False,False,False,False,,,Trick E. Tea – Words Of Fury / Words Of Wisdom,,
+DC1,currentboutique.com,dc_based,https://currentboutique.com/products/trina-turk-black-and-brown-silk-blouse-sz-p-cb1-11164,walled,,,,,,,,False,False,False,False,,,,,
+DC1,currentboutique.com,dc_based,https://currentboutique.com/products/trina-turk-bright-floral-tank-dress-sz-6,walled,,,,,,,,False,False,False,False,,,,,
+DC1,currentboutique.com,dc_based,https://currentboutique.com/products/see-by-chloe-red-short-sleeve-dress-sz-4,walled,,,,,,,,False,False,False,False,,,,,
+DC1,masondixiefoods.com,dc_based,https://masondixiefoods.com/products/cheddar-sausage-biscuit,no_markup_price,,,,,,,,False,False,False,False,,,Cheddar Sausage Biscuit,,
+DC1,masondixiefoods.com,dc_based,https://masondixiefoods.com/products/croissant-sandwich-with-sausage-egg-cheese,no_markup_price,,,,,,False,False,False,False,False,False,False,$79.95,"CROISSANT SANDWICH WITH SAUSAGE, EGG & CHEESE",,
+DC1,masondixiefoods.com,dc_based,https://masondixiefoods.com/products/blueberry-lemon-scones,no_markup_price,,,,,,,,False,False,False,False,,,Blueberry Lemon Scones,,
+DC1,rewilddc.com,dc_independent,https://www.rewilddc.com/products/ruby-flake,match,rendered,79.99,79.99,0.0,0.0,False,False,False,False,False,False,False,Sale price $79.99,Ruby Flake,False,
+DC1,rewilddc.com,dc_independent,https://www.rewilddc.com/products/citronella-candle,match,rendered,39.99,39.99,0.0,0.0,False,False,False,False,False,False,False,Sale price $39.99,Citronella Candle,False,
+DC1,rewilddc.com,dc_independent,https://www.rewilddc.com/products/peperomia-obtusifolia,match,rendered,11.0,11,0.0,0.0,False,False,False,False,False,False,False,Sale price $11.00,Peperomia obtusifolia,False,
+DC1,shopmadeindc.com,dc_independent,https://www.shopmadeindc.com/product/oven-mitt-dc-monsters-naked-decor/IEOIQGAXBGX7Z4W6ORZBFXUK,match,rendered,15.0,15,0.0,0.0,False,False,False,False,False,False,False,$15.00,Oven Mitt (DC Monsters) - Naked Decor,,
+DC1,shopmadeindc.com,dc_independent,https://www.shopmadeindc.com/product/magnet-dc-map-mann-made-designs/7437,match,rendered,7.0,7,0.0,0.0,False,False,False,False,False,False,False,$7.00,Magnet (DC Map) - Mann Made Designs,,
+DC1,shopmadeindc.com,dc_independent,https://www.shopmadeindc.com/product/message-buttons-button-set-leda-black/5707,match,rendered,12.0,12,0.0,0.0,False,False,False,False,False,False,False,$12.00,Message Buttons (Button Set) - Leda Black,,
+DC1,valleybrooktea.com,dc_independent,https://www.valleybrooktea.com/product-page/teal-tea-pot-tea-set-in-store-only,match,raw,369.0,369,0.0,0.0,False,False,False,False,False,False,False,$369.00,Teal Tea Pot Tea Set (in-store only),,False
+DC1,valleybrooktea.com,dc_independent,https://www.valleybrooktea.com/product-page/blue-sky-travel-tea-set,match,raw,59.0,59,0.0,0.0,False,False,False,False,False,False,False,$59.00,Blue Sky Travel Tea Set,,False
+DC1,valleybrooktea.com,dc_independent,https://www.valleybrooktea.com/product-page/white-peony,match,raw,3.75,3.75,0.0,0.0,False,False,False,False,False,False,False,$3.75,White Peony,,False
+DC1,thephoenixdc.com,dc_independent,https://www.thephoenixdc.com/products/standing-face-brush,match,rendered,22.0,22,0.0,0.0,False,False,False,False,False,False,False,$22.00,STANDING FACE BRUSH,,
+DC1,thephoenixdc.com,dc_independent,https://www.thephoenixdc.com/products/suzette-a-table-iris-suzie-napkins-s-5,match,rendered,46.0,46,0.0,0.0,False,False,False,False,False,False,False,$46.00,SUZETTE À TABLE | SALEM SAPIN NAPKINS | S/4,,
+DC1,thephoenixdc.com,dc_independent,https://www.thephoenixdc.com/products/elizabeth-benotti-small-pinched-plate,match,rendered,75.0,75,0.0,0.0,False,False,False,False,False,False,False,$75.00,ELIZABETH BENOTTI | SMALL PINCHED PLATE,,

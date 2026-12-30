@@ -1,0 +1,2 @@
+User-agent: *
+Sitemap: https://byrdlandrecords.com/sitemap.xml

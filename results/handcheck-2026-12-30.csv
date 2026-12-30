@@ -1,0 +1,11 @@
+item,site,panel,coded,hand_verdict,note
+terms,eachpeachmarket.com,dc_independent,conditional,agent_rule,"one clause bans 'AI tools (such as agentic AI)'; section 14 allows agents that identify themselves and do not mimic people; reread on the live page 30 Dec"
+returns,georgetowncupcake.com,dc_based,30 days,wrong_data,"product data says 30 day free returns by mail; the shop's refund policy says 'we do not accept returns' (both read 29 Dec, US Eastern)"
+returns,bluemercury.com,dc_based,90 days,correct,"refund policy: returns within 90 days"
+returns,1790coffee.com,dc_independent,no returns,correct,"refund policy: no returns on coffee or gift cards"
+price,shop.compasscoffee.com,dc_independent,markup_higher x2,different_offer,"'Subscribe to save' is ticked on load, so the page shows the repeat delivery price (15.29, 74.69) while the data gives the one-off price (16.99, 82.99)"
+price,threelittles.co,dc_independent,markup_higher + markup_lower,excluded,"both items sold out, no price shown"
+price,calabashtea.com,dc_independent,markup_higher,misread,"script read a 'Save $0.80' badge; page price 15.99 matches"
+access,homerule.com,dc_independent,walled,site_down,"503 to every client including normal Chrome"
+access,howltothechief.com,dc_independent,walled,refuses_label,"normal Chrome 200, same Chrome with the research label 403"
+access,thebigbadwoof.com,dc_independent,walled,refuses_label,"normal Chrome 200, same Chrome with the research label 403"
